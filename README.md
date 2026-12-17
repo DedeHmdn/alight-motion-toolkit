@@ -17,7 +17,6 @@ Render preset **Alight Motion** (XML, ZIP, atau share link) menjadi PNG atau MP4
 - Node.js 20 atau lebih baru.
 - npm.
 - `ffmpeg` dan `ffprobe` tersedia di `PATH`.
-- Linux, macOS, Windows (WSL), atau Termux proot Debian.
 
 Cek cepat:
 
