@@ -1,0 +1,14 @@
+<scene title="Smoke Test" width="64" height="64" totalTime="1000" fps="10" bgcolor="#ff000000">
+  <shape id="dot" startTime="0" endTime="1000" s=".circle" fillType="color">
+    <transform>
+      <location value="32,32,0"/>
+      <scale value="1,1"/>
+      <opacity>
+        <kf t="0" v="0"/>
+        <kf t="1" v="1"/>
+      </opacity>
+    </transform>
+    <fillColor value="#ffffffff"/>
+    <property name="size" type="vec2" value="12,12"/>
+  </shape>
+</scene>

@@ -1,0 +1,23 @@
+{
+  "name": "alight-motion-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render Alight Motion XML, ZIP, and share-link presets to PNG or MP4 with Node.js, FFmpeg, and parallel workers.",
+  "main": "am.js",
+  "bin": {
+    "am": "am.js",
+    "am-render": "render.js"
+  },
+  "scripts": {
+    "start": "node am.js",
+    "test": "node --test tests/*.test.js",
+    "render": "node render.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "fast-xml-parser": "^5.12.1"
+  }
+}
