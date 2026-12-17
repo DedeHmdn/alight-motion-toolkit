@@ -2,8 +2,6 @@
 
 Render preset **Alight Motion** (XML, ZIP, atau share link) menjadi PNG atau MP4 langsung dari terminal. Memakai Node.js, `@napi-rs/canvas`, dan FFmpeg tanpa aplikasi Alight Motion. Renderer mendukung **worker paralel** dengan hasil frame identik piksel terhadap mode single-process.
 
-#AlightMotion #AMPreset #AlightMotionPreset #Renderer #FFmpeg #NodeJS #JavaScript #VideoEditing #MotionGraphics #CLI #OpenSource #Termux #Linux
-
 ## Fitur
 
 - Load share link, XML, ZIP, atau package `projectfiles.zip`.
@@ -155,7 +153,3 @@ npm test
 ```
 
 Test worker membutuhkan `ffmpeg` karena membandingkan hasil decode video single-process dan paralel.
-
-## Topik
-
-#AlightMotion #AMPreset #AlightMotionPreset #Renderer #FFmpeg #NodeJS #JavaScript #VideoEditing #MotionGraphics #CLI #OpenSource #Termux #Linux #Android #Proot #Automation
